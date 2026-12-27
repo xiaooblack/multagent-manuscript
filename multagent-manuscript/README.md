@@ -1,5 +1,7 @@
 # multagent-manuscript
 
+> 本目录是**与 Kimi Code 无关的核心工作流与脚本**。任何能读取 Markdown 指令并运行 Python 的 agent 都可以使用，安装方式见仓库根目录的 `AGENTS.md` 和 `INSTALL.md`；Kimi Code 的斜杠命令仅是 `integrations/kimi-code/` 下的可选集成。
+
 多 Agent 协作的英文学术稿翻译与打磨工具（以物理海洋学论文的工作流为原型），在**不破坏 Word 里 MathType 公式、图片、EndNote 域和格式**的前提下完成翻译、交叉审核、裁决和写回。
 
 ## 两种核心能力
