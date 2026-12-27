@@ -30,4 +30,4 @@ Read `INSTALL.md` (bilingual). In short:
 
 ## License / 许可
 
-MIT-NC (MIT with a Non-Commercial clause). See `LICENSE` for the full text. Non-commercial use, modification and sharing are permitted with attribution; commercial use requires prior written permission from the copyright holder.
+MITNC-1.1 (MIT + No Capture). See `LICENSE` for the full official text (only the copyright line is replaced by `Boyan Wu (xiaooblack)`). Non-excluded users keep MIT-style rights, including modification, redistribution and commercial use. Excluded Parties under Section 2 receive no rights, while independent non-excluded users may still use the work with AI services under session-limited inference, transient caching and legally required abuse logging. MITNC-1.1 is source-available, not OSI Open Source. Official text: <https://github.com/the-shop/mitnc>.

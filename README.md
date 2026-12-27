@@ -1,5 +1,7 @@
 # multagent-manuscript
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 多 Agent 协作的学术稿件翻译与打磨工作流，以物理海洋学论文的实际流程为原型。核心内容是**可移植的 Markdown 工作流 + Python 脚本**，不绑定 Kimi Code，任何 agent 都可以读取并使用。
 
 An agent-agnostic workflow for translating and polishing scientific manuscripts with multiple agents, distilled from a real physical oceanography manuscript project. The core is a **portable Markdown workflow plus Python scripts**, not a Kimi Code-only package.
@@ -112,10 +114,10 @@ Key mechanisms:
 
 ## License
 
-本项目采用 **MIT-NC（MIT + 非商业条款）**，全文见 `LICENSE`。允许署名后的非商业使用、修改和分享；商业使用须事先获得版权人的书面许可。
+本项目采用 **MITNC-1.1（MIT + No Capture）**，全文见 `LICENSE`（官方原文，仅将版权行替换为 `Boyan Wu (xiaooblack)`）。它给未被排除的使用者保留 MIT 式权利，包括修改、分发和商用；但按照第 2 条的行为条件，保留对从事“公众知识捕获后限制公众研究”行为的实验室、关联系统及其爬虫/训练/评测管线的全部权利，Anthropic 在满足这些条件时也在排除范围内。未被排除的独立用户仍可将本项目用于自己的 AI 工具（仅限短暂的会话级推理、临时缓存和依法需要的安全日志），不会因此被禁止。
 
-This project is released under **MIT-NC (MIT with a Non-Commercial clause)**. See `LICENSE` for the full text. Non-commercial use, modification and sharing are permitted with attribution; commercial use requires prior written permission from the copyright holder.
+This project uses **MITNC-1.1 (MIT + No Capture)**, copied verbatim from the official license with only the copyright line replaced by `Boyan Wu (xiaooblack)`. Non-excluded users keep MIT-style rights, including modification, redistribution and commercial use. Section 2 reserves all rights against conduct such as asymmetric research restriction or asymmetric VIP gating by model providers, their controlled groups and covered services. Independent non-excluded users may still use the work with AI services for their own purposes under session-limited inference, transient caching and legally required abuse logging.
 
-需要说明的是，MIT-NC 不是 OSI 定义下的标准开源许可证，只能约束商业使用，不能阻止任何 AI 或人阅读公开仓库的内容。如果以后想改为更宽松的标准 MIT，只需替换 `LICENSE` 即可。
+MITNC-1.1 是 source-available 许可证，不是 OSI 定义下的开源许可证（GitHub 会显示为 `Other`）。条款本身也不能保证技术上阻止爬虫或下载，实际效力取决于版权法、平台条款和执行情况。官方文本与采用说明见 <https://github.com/the-shop/mitnc>。
 
-Note that MIT-NC is not an OSI-approved open-source license. It restricts commercial use but cannot technically prevent Claude or any other agent/person from reading a public repository. You may replace it with the standard MIT license later if you prefer a fully permissive license.
+MITNC-1.1 is source-available, not OSI Open Source (GitHub shows it as `Other`). The license text alone cannot technically prevent crawling or downloading; practical effect depends on copyright law, platform terms and enforcement. Official text and adoption notes: <https://github.com/the-shop/mitnc>.

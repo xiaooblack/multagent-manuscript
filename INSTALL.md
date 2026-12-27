@@ -80,4 +80,4 @@ This step is only for Kimi Code. Copy the four alias `.md` files from `integrati
 - 句长统计只是诊断参考，不是硬性通过标准。Sentence-length statistics are advisory only.
 - 中文 OMML 直接注入全新英文段落的自动化写入是后续扩展，目前先由主代理在基线副本中插入公式。Direct injection of Chinese OMML into brand-new paragraphs is a planned extension; for now a baseline copy is prepared first.
 - 不强杀 Word 进程；实机验证后正常关闭 Word。Never force-kill Word; always close it cleanly after verification.
-- 许可证为 MIT-NC（非商业使用），全文见 `LICENSE`。The license is MIT-NC (non-commercial only), see `LICENSE` for details.
+- 许可证为 MITNC-1.1（MIT + No Capture），全文见 `LICENSE`（官方原文，仅替换版权行）。未被排除的使用者保留 MIT 式权利（含修改、分发和商用）；独立非排除用户仍可在会话级推理范围内使用 AI 工具。MITNC-1.1 是 source-available 而非 OSI 开源许可证。The license is MITNC-1.1 (MIT + No Capture), copied verbatim from the official text with only the copyright line replaced. Non-excluded users keep MIT-style rights including commercial use, while independent non-excluded users may still use AI services under session-limited inference. It is source-available, not OSI Open Source.

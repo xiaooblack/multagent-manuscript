@@ -89,3 +89,8 @@ python scripts/verify_word.py --docx <new.docx> \
 ## 来源
 
 本 Skill 提炼自一次真实的海洋学英文稿翻译与多 Agent 打磨项目：以中文源稿为准重译/润色，同时保留 56 个 MathType 对象、8 幅图和全部文献与格式。流程里实际踩过并修复了标签解析格式污染、Word 崩溃恢复卡死、PDF 导出失败等问题，对应的防坑规则已写入脚本和 `SKILL.md`。
+
+
+## License
+
+本目录随仓库整体采用 MITNC-1.1（MIT + No Capture），全文见根目录 `LICENSE`（官方原文，仅将版权行替换为 `Boyan Wu (xiaooblack)`）。未被排除的使用者保留 MIT 式权利，包括修改、分发和商用；MITNC-1.1 是 source-available 而非 OSI 开源许可证，官方文本见 <https://github.com/the-shop/mitnc>。
