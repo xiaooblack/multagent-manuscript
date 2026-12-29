@@ -82,6 +82,8 @@ Copy the four alias files from `integrations/kimi-code/` into `~/.kimi-code/skil
 /multagent-manuscript-verify <待检查DOCX路径与锚点>
 ```
 
+只想处理某一节时，在命令里写清楚节名和“其他段落保持原文和格式不变”，主流程会用 `--ranges` 或段落 ID 列表只处理该节；未明确范围时，不应直接用 `--all-prose` 全篇改写。若只需打磨已有英文的一节而无需翻译，优先调用 `/multagent-manuscript-polish` 而不是 `/multagent-manuscript-all`。
+
 ---
 
 ## 为什么适合多 agent 使用 / Why it works across agents

@@ -26,4 +26,6 @@ arguments:
 - 写回：`${KIMI_SKILL_DIR}/multagent-manuscript/scripts/build_docx.py`（输出新文件，不覆盖原稿）
 - 视觉验证：`${KIMI_SKILL_DIR}/multagent-manuscript/scripts/verify_word.py`
 
+**只想翻译新增的一节时**：必须用 `--ranges` 或明确的 ID 列表限定该节，**不要**用 `--all-prose`。未指定范围时先确认并报告将修改的段落 ID，其他已调整好的英文保持原文和格式不动。
+
 已有 MathType/OMML 对象原样保留；普通文本上下标用 `<sup>`/`<sub>`（Word `vertAlign`），不得出现 Unicode 上下标字符；不编造文献。

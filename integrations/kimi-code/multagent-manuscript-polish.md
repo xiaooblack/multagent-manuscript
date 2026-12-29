@@ -26,4 +26,6 @@ arguments:
 - 写回：`${KIMI_SKILL_DIR}/multagent-manuscript/scripts/build_docx.py`
 - Word 实机/视觉验证：`${KIMI_SKILL_DIR}/multagent-manuscript/scripts/verify_word.py`
 
+**只想打磨一节时**：必须用 `--ranges` 或明确的 ID 列表限定该节，**不要**用 `--all-prose`。未指定范围时先确认并报告将修改的段落 ID，其他段落保持原文和格式不动。
+
 底线：不覆盖用户原中英文稿；保留用户手动改过的旧英文和 MathType 对象；上下标必须是 Word `vertAlign`；不编造文献；不强杀 Word 进程。

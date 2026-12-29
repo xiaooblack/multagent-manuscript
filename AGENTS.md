@@ -27,6 +27,7 @@ Read `INSTALL.md` (bilingual). In short:
 - Do not invent references. Verify real bibliographic data before adding entries.
 - Never force-kill Word processes. Clean-close Word after read-only verification.
 - Sentence-length metrics are advisory diagnostics, not hard pass/fail criteria.
+- Always confirm the intended scope before editing. For section-only work, use `--ranges` or explicit paragraph ID lists and never `--all-prose`; leave every other paragraph unchanged.
 
 ## License / 许可
 
