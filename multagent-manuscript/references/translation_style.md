@@ -8,6 +8,7 @@
 - 尊重用户已经手动改过的旧英文（若存在），只做指定范围内的新增或改写，不整篇覆盖用户的劳动成果。
 - 专业术语必须准确、严谨、全文统一（例如本类论文中的 `available potential energy (APE)`、`kinetic energy (KE)`、`internal tides (ITs)`、`near-inertial waves`、`balanced flow`、`forward cascade`、`inverse cascade`、`frontogenesis`、`vertical tilting term`、`horizontal frontogenesis term`）。**同一概念重复出现时允许甚至鼓励使用同一个术语，不要为了避重复换同义词。**
 - 用词和句式尽量基本通俗，不堆砌生僻词；长短句搭配，符合真人写作节奏，而不是刻意把每句写成一样长。
+- 避免无依据的形容词/副词强化与堆砌，不为语言“更有气势”而增加中文没有的评价词或程度词；程度表达必须与中文或数据一致，优先用名词、动词和具体数值表达强弱。专业术语中的必要复合修饰，以及中文明确给出的程度（如“显著”“约两倍”“超过 6 倍”）必须保留。
 - 语气强弱与中文一致（`suggests`、`may`、`more likely`、`can` 等不能删成肯定断言，也不能把可能写成证明）。
 
 ## 2. 句式与标点

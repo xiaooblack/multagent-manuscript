@@ -28,6 +28,7 @@ Read `INSTALL.md` (bilingual). In short:
 - Never force-kill Word processes. Clean-close Word after read-only verification.
 - Sentence-length metrics are advisory diagnostics, not hard pass/fail criteria.
 - Always confirm the intended scope before editing. For section-only work, use `--ranges` or explicit paragraph ID lists and never `--all-prose`; leave every other paragraph unchanged.
+- Technical terms may and should be repeated for accuracy, without synonym substitution for variety. Avoid unsupported adjective/adverb intensifiers and stacked evaluative modifiers, while preserving necessary technical modifiers and degree statements supported by the source or data.
 
 ## License / 许可
 
